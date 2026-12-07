@@ -27,7 +27,7 @@ import {
 } from "@mui/material";
 import Cytoscape from "cytoscape";
 import { useCallback, useMemo, useRef, useState } from "react";
-import textMetrics from "text-metrics";
+import * as textMetrics from "text-metrics";
 import { makeStyles } from "tss-react/mui";
 
 import EmptyState from "@lichtblick/suite-base/components/EmptyState";
