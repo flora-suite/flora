@@ -21,7 +21,7 @@ describe("RosbridgeDataSourceFactory", () => {
     const metricsCollector = {} as never;
     factory.initialize({ params: { url: "ws://robot:9090" }, metricsCollector } as never); // NOSONAR(S5332): ws:// is intentionally accepted for local rosbridge
     expect(RosbridgePlayer).toHaveBeenCalledWith({
-      url: "ws://robot:9090",
+      url: "ws://robot:9090", // NOSONAR(S5332): ws:// is intentionally accepted for local rosbridge
       metricsCollector,
       sourceId: "rosbridge-websocket",
     });
