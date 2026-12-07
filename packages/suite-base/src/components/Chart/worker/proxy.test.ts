@@ -19,7 +19,7 @@ describe("proxyTyped", () => {
     } as never);
     const data = result.datasets[0]!.data as unknown as Record<string, unknown>;
 
-    expect(data.length).toBe(3);
+    expect(data).toHaveLength(3);
     expect(data[0]).toEqual({ x: 1, y: 3, value: "a" });
     expect(data[1]).toEqual({ x: 2, y: 4, value: "b" });
     expect(data[2]).toEqual({ x: 5, y: 6, value: "c" });

@@ -100,7 +100,7 @@ describe("FetchReader", () => {
     reader.destroy();
     rejectRead(new Error("aborted"));
 
-    await end;
+    await expect(end).resolves.toBeUndefined();
   });
 
   it("aborts the underlying request when destroyed", () => {
