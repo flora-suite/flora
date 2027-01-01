@@ -35,7 +35,7 @@
     "builder-util": "26.16.0",
     "clean-webpack-plugin": "4.0.0",
     "dmg-builder": "26.0.20",
-    "electron": "45.1.0",
+    "electron": "45.8.2",
     "electron-builder": "26.18.0",
     "electron-builder-squirrel-windows": "26.18.0",
     "electron-devtools-installer": "4.0.0",
